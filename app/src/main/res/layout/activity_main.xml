@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/placeText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="인천시 연수구 송도동"
+        android:textColor="@color/white"
+        android:textSize="35dp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/smileImage"
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        android:layout_marginTop="20dp"
+        android:adjustViewBounds="true"
+        android:src="@drawable/smile"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/placeText" />
+
+
+    <TextView
+        android:id="@+id/statusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="훌륭함"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="45dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/smileImage"
+        />
+
+    <TextView
+        android:id="@+id/sunStatusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="태양광 추적 완료"
+        android:textColor="@color/white"
+        android:textStyle="bold"
+        android:textSize="30dp"
+        android:layout_marginTop="15dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/statusText"
+        />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/statusBox"
+        android:layout_width="match_parent"
+        android:layout_marginTop="30dp"
+        android:layout_marginStart="30dp"
+        android:layout_marginEnd="30dp"
+        android:layout_height="250dp"
+        android:orientation="horizontal"
+        android:background="@drawable/rounded_rect"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/sunStatusText">
+
+        <TextView
+            android:id="@+id/weatherText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="현재 날씨"
+            android:textColor="@color/white"
+            android:textSize="30dp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/view"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/weatherSmile"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="10dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/smile"
+            app:layout_constraintEnd_toEndOf="@+id/weatherText"
+            app:layout_constraintStart_toStartOf="@id/weatherText"
+            app:layout_constraintTop_toBottomOf="@id/weatherText"
+            />
+
+        <TextView
+            android:id="@+id/weatherStatusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="맑음"
+            android:textColor="@color/white"
+            android:textSize="30dp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/weatherText"
+            app:layout_constraintStart_toStartOf="@id/weatherText"
+            app:layout_constraintTop_toBottomOf="@id/weatherSmile" />
+
+        <View
+            android:id="@+id/view"
+            android:layout_width="1dp"
+            android:layout_height="match_parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/sunCloseText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="일몰 시각"
+            android:textColor="@color/white"
+            android:textSize="30dp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@+id/view"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/sunCloseSmile"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:layout_marginTop="10dp"
+            android:adjustViewBounds="true"
+            android:src="@drawable/sun"
+            app:layout_constraintEnd_toEndOf="@+id/sunCloseText"
+            app:layout_constraintStart_toStartOf="@id/sunCloseText"
+            app:layout_constraintTop_toBottomOf="@id/sunCloseText"
+            />
+
+        <TextView
+            android:id="@+id/sunCloseTimeText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="5dp"
+            android:text="17:21"
+            android:textColor="@color/white"
+            android:textSize="30dp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toEndOf="@+id/sunCloseText"
+            app:layout_constraintStart_toStartOf="@id/sunCloseText"
+            app:layout_constraintTop_toBottomOf="@id/sunCloseSmile" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <ImageView
+        android:id="@+id/sunOnOff"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:adjustViewBounds="true"
+        android:src="@drawable/off"
+        android:layout_marginTop="10dp"
+        app:layout_constraintBottom_toTopOf="@id/bluetoothStatusText"
+        app:layout_constraintStart_toStartOf="@id/statusBox"
+        app:layout_constraintTop_toBottomOf="@+id/statusBox" />
+
+    <ImageView
+        android:id="@+id/bluetoothOnOff"
+        android:layout_width="120dp"
+        android:layout_height="120dp"
+        android:adjustViewBounds="true"
+        android:src="@drawable/bluetooth_off"
+        app:layout_constraintEnd_toStartOf="@id/centerLine"
+        app:layout_constraintBottom_toBottomOf="@+id/sunOnOff"
+        app:layout_constraintStart_toEndOf="@id/sunOnOff"
+        app:layout_constraintTop_toTopOf="@+id/sunOnOff" />
+    <View
+        android:id="@+id/centerLine"
+        android:layout_width="1dp"
+        android:layout_height="match_parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+
+    <ImageView
+        android:id="@+id/arrow_container"
+        android:layout_width="330dp"
+        android:layout_height="130dp"
+        android:src="@drawable/arrow_container"
+        android:adjustViewBounds="true"
+        app:layout_constraintBottom_toBottomOf="@+id/bluetoothOnOff"
+        app:layout_constraintStart_toEndOf="@id/centerLine"
+        app:layout_constraintTop_toTopOf="@+id/bluetoothOnOff" />
+
+    <ImageView
+        android:id="@+id/left_arrow"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:layout_marginStart="50dp"
+        android:adjustViewBounds="true"
+        android:src="@drawable/left_arrow_off"
+        app:layout_constraintBottom_toBottomOf="@+id/bluetoothOnOff"
+        app:layout_constraintStart_toStartOf="@id/arrow_container"
+        app:layout_constraintTop_toTopOf="@+id/bluetoothOnOff" />
+
+    <ImageView
+        android:id="@+id/right_arrow"
+        android:layout_width="100dp"
+        android:layout_height="100dp"
+        android:adjustViewBounds="true"
+        android:layout_marginEnd="50dp"
+        android:src="@drawable/right_arrow_off"
+        android:translationZ="1dp"
+        app:layout_constraintBottom_toBottomOf="@+id/bluetoothOnOff"
+        app:layout_constraintEnd_toEndOf="@id/arrow_container"
+        app:layout_constraintTop_toTopOf="@+id/bluetoothOnOff"  />
+
+
+
+
+
+    <TextView
+        android:id="@+id/bluetoothStatusText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textSize="20dp"
+        android:text="Bluetooth 연결 안됨"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/sunOnOff"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+
+
+
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

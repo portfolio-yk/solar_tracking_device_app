@@ -1,0 +1,4 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#BA7FD7" /> <!-- 네모난 영역의 배경색 -->
+    <corners android:radius="20dp" /> <!-- 모서리를 둥글게 하는 반지름 값 -->
+</shape>
